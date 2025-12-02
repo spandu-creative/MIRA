@@ -1,0 +1,75 @@
+body { 
+    font-family: sans-serif; 
+    margin: 20px; 
+}
+
+ul { 
+    list-style-type: none; 
+    padding: 0; 
+}
+
+li { 
+    padding: 15px; 
+    border: 1px solid #ccc; 
+    margin-bottom: 12px; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    border-radius: 10px;
+    background: #f8f8f8;
+}
+
+.status { 
+    font-weight: bold; 
+    margin-right: 10px; 
+}
+
+.status.confirmed { color: green; }
+.status.pending   { color: orange; }
+.status.cancelled { color: red; }
+.status.noshow    { color: purple; }
+
+button { 
+    padding: 8px 12px; 
+    margin-left: 5px; 
+    cursor: pointer; 
+    border: none;
+    border-radius: 5px;
+}
+
+.confirm-btn { background: green; color: white; }
+.cancel-btn  { background: red; color: white; }
+.no-show-btn { background: orange; color: white; }
+
+.hide { display: none; }
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ccc;
+}
+
+th {
+    background: #f4f4f4;
+    font-weight: bold;
+}
+
+tr:hover {
+    background-color: #f9f9f9;
+}
+
+button {
+    padding: 5px 8px;
+    cursor: pointer;
+    margin: 2px;
+}
+
+.confirm { background-color: green; color: white; }
+.cancel { background-color: red; color: white; }
+.noshow { background-color: orange; color: white; }
+.send { background-color: blue; color: white; }

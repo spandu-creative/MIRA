@@ -1,0 +1,28 @@
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 20px; background-color: #f0f8ff; color: #333; }
+.container { max-width: 900px; margin: auto; background: white; padding: 30px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+.hidden { display: none !important; }
+.form-group { margin-bottom: 15px; }
+input, select, button { padding: 10px; box-sizing: border-box; width: 100%; margin-top: 5px; }
+button { background-color: #0056b3; color: white; border: none; cursor: pointer; }
+button:hover { background-color: #004494; }
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th, td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+.total-area { margin-top: 20px; text-align: right; font-size: 1.4em; color: #0056b3; }
+
+/* Error Management Styling */
+.error-container {
+    background-color: #ffcccc;
+    color: #cc0000;
+    padding: 15px;
+    border: 1px solid #cc0000;
+    margin-bottom: 20px;
+    display: none;
+    font-weight: bold;
+}
+
+/* Print Styles */
+@media print {
+    body { background-color: white; }
+    #billing-form, button { display: none !important; }
+    #invoice-display { display: block !important; border: none; }
+}

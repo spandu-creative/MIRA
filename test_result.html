@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIRA Patient Results Dashboard</title>
+    <link rel="stylesheet" href="results_style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Patient Test Results Portal (MIRA Simulation)</h1>
+        <p>Welcome, John Doe. Your automated results are below.</p>
+        
+        <div id="results-list">
+            <!-- Results will be loaded here by JavaScript -->
+        </div>
+
+        <button id="refresh-btn" onclick="fetchResults()">Simulate Check for New Results (MIRA RPA)</button>
+    </div>
+
+    <!-- The Acknowledgment Modal -->
+    <div id="acknowledgment-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>Action Required: Acknowledge Results</h2>
+            <p>MIRA requires confirmation that you have reviewed your latest test results.</p>
+            <button onclick="acknowledgeResults()">I Acknowledge and Understand My Results</button>
+        </div>
+    </div>
+
+    <script src="results_script.js"></script>
+</body>
+</html>
